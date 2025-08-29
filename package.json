@@ -1,0 +1,23 @@
+{
+  "name": "create-bawo-backend",
+  "version": "0.1.0",
+  "description": "Scaffold a Node/Express API (JS/TS) with useful tools.",
+  "bin": {
+    "create-bawo-backend": "bin/index.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "author": "joseph bawo",
+  "dependencies": {
+    "prompts": "^2.4.2"
+  }
+}
